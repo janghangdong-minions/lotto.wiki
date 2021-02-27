@@ -12,6 +12,9 @@ export PATH=$PATH:$GOBIN
 를 넣고,
 source .bash_profile(.bashrc) 를 실행
 
+- * 혹은 개인설정으로 init.bash 를 만들어서, .bash_profile에 source ~/init/init.bash (디렉토리를 생성한뒤) 입력후 
+init.bash 에서 환경설정을 해주어도 된다 .
+
 - 5. go env를 실행해서 환경변수를 확인한다.
 - 6. 이전에 만든 goWorkSpace/src 안에 go파일을 생성한후 테스트를 진행한다.
 
