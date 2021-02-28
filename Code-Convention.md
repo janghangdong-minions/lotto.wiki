@@ -1,3 +1,5 @@
+## 작업을 시작하기 전에
+git pull upstream main
 ## PR 하기 전에
 - go test
 - go vet
