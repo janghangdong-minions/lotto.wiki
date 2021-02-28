@@ -3,9 +3,11 @@
 - 2. GOPATH 를 설정하자.
 
 GOPATH 란 작업 파일들이 들어갈 디렉토리를 의미하며 사용자의 프로젝트 뿐만 아니라 수많은 오픈 소스 코드들을 내려 받을 경우에 저장되는 공간.
-- 3. GOPATH를 설정하기전, 앞으로 go 를 작업할 디렉토리를 생성해야한다. 
+- 3. GOPATH를 설정하기전, 앞으로 go 를 작업할 디렉토리를 생성해야한다.
+
 mkdir /Users/$USERNAME/goWorkSpace 로 디렉토리를 하나생성하고, 디렉토리안에 src,pkg,bin 이라는 3개의 디렉토리를 생성한다.  
 - 4. go 작업 디렉토리를 생성했다면, 이제 GOPATH를 설정하자 /Users 디렉토리에있는 .bash_profile 에 (혹은 .bashrc) 
+
 * vim ./bash_profile 
 export GOPATH=/home/$USERNAME/goWorkSpace
 export GOBIN=$GOPATH/bin
