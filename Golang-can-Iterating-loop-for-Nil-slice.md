@@ -1,0 +1,1 @@
+[golang can iterating loop for nil slice](https://thanhtungvo.medium.com/golang-can-iterating-loop-for-nil-slice-ff0727911f54)
