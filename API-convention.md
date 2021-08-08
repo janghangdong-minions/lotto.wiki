@@ -1,7 +1,7 @@
 ### URL
 /api/:objectname
 ### 함수이름
-- method + object name
+- action + object name
 - ex) GetRandomnum
 ### 함수 구조
 - 메소드마다 함수 하나씩.
